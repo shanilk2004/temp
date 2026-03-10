@@ -1,0 +1,27 @@
+﻿python : D:\programing\projects\makeato
+n\Wiki-Cusat\chatbot\backend\test_embed
+.py:1: FutureWarning: 
+At line:1 char:1
++ python test_embed.py > out.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpeci 
+   fied: (D:\programing\p...FutureWar  
+  ning: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCo 
+   mmandError
+ 
+
+All support for the 
+`google.generativeai` package has 
+ended. It will no longer be receiving 
+updates or bug fixes. Please switch to 
+the `google.genai` package as soon as 
+possible.
+See README for more details:
+
+https://github.com/google-gemini/deprec
+ated-generative-ai-python/blob/main/REA
+DME.md
+
+  import google.generativeai as genai
+Embedding error: 403 Your API key was reported as leaked. Please use another API key.

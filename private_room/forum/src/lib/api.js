@@ -1,4 +1,4 @@
-const API_URL = 'http://127.0.0.1:8001';
+const API_URL = 'http://127.0.0.1:8002';
 
 export const api = {
     getMessages: async (roomId) => {
@@ -49,6 +49,6 @@ export const api = {
     },
 
     getWebSocketUrl: (roomId) => {
-        return `ws://127.0.0.1:8001/ws/${roomId}`;
+        return `ws://127.0.0.1:8002/ws/${roomId}`;
     }
 };

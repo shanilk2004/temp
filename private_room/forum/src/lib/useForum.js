@@ -87,7 +87,7 @@ export const useForum = (roomId) => {
                 // Handle both relative and absolute URLs from backend
                 mediaUrl = uploadRes.url.startsWith('http')
                     ? uploadRes.url
-                    : `http://127.0.0.1:8001${uploadRes.url}`;
+                    : `http://127.0.0.1:8002${uploadRes.url}`;
             }
 
             const userName = localStorage.getItem('wiki_user_name') || 'Campus User';
